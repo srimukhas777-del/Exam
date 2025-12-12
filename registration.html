@@ -1,0 +1,278 @@
+:wq
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Form</title>
+   <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+      min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+            animation: slideIn 0.6s ease-out;
+        }
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px) scale(0.95);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+
+        .event-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #e91e63;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .event-date {
+            color: #777;
+            font-size: 14px;
+        }
+
+.form-group {
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #555;
+            font-weight: 500;
+        
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"] {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #ddd;
+            border-radius: 12px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        input:focus {
+            outline: none;
+            borer-color: #ff6b9d;
+            box-shadow: 0 0 0 4px rgba(255, 107, 157, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .error {      border-color: #e74c3c !important;
+            box-shadow: 0 0 0 4px rgba(231, 76, 60, 0.1) !important;
+        }
+
+        .success {
+          border-color: #27ae60 !important;
+            box-shadow: 0 0 0 4px rgba(39, 174, 96, 0.1) !important;
+        }
+
+        .message {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            font-size: 13px;
+           padding: 5px 0;
+            min-height: 22px;
+        }
+
+        .error-message {
+            color: #e74c3c;
+        }
+
+        .success-message {
+            color: #27ae60;
+        }
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+      rsor: pointer;
+        }
+
+        .checkbox-group input[type="checkbox"] {
+            width: auto;
+            magin-right: 12px;
+            margin-top: 2px;
+            transform: scale(1.3);
+        }
+
+        .checkbox-label {
+            line-height: 1.4;
+            color: #555;
+        }
+
+        button 
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, #ff6b9d 0%, #e91e63 100%);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease     opacity: 0.7;
+        }
+
+        button:hover:not(:disabled) {
+            transform: translateY(-3px);
+           box-shadow: 0 12px 24px rgba(255, 107, 157, 0.4);
+        }
+
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        button:not(:disabled) {
+            opacity: 1;
+        
+
+        .success-alert {
+            display: none;
+            background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+            color:          padding: 18px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 20px;
+            font-weight: 500;
+           animation: bounceIn 0.4s ease;
+        }
+
+        @keyframes bounceIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            50% {
+               transform: scale(1.05);
+            }
+
+            100% {
+                opacity: 1;
+               transform: scale(1);
+            }
+        }
+
+        .registrations-list {
+      top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        .reg-item {        background: #f8f9fa;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            font-size: 14px;
+          display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+      .reg-count {
+            text-align: center;
+            color: #e91e63;
+            font-weight: bold;
+            margin-top: 10px;
+        
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 25px;
+           
+    </style>
+</head>
+
+<body>
+    <div class="container>
+        <div class="event-header">
+            <h2>User Registration Form </h2>
+            <div class="event-date">December 2025 </div>
+        </div>
+        <form id="regForm"
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="John Doe" required>
+                <div class="message" id="nameMsg"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="john@example.com" required>
+                <div class="message" id="emailMsg"></div
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+1 (123) 456-7890" requi      <div class="message" id="phoneMsg"></div>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" required>
+             <label for="terms" class="checkbox-label">
+                    I agree to the terms & conditions and confirm my attendance.
+                </label>
+            </div>
+
+            <tton type="submit" id="submitBtn" disabled>Register for Event</button>
+
+            <div class="success-alert" id="successAlert">
+                🎉 Registration successful! Check your email for confirmation.
+            </div>
+        </form>
+        <div id="registrationsList" class="registrations-list" style="display: none;">
+            <h3 style="text-align: center; color: #333; margin-bottom: 15px;">Recent Registrations</h3>
+            <div id="regItems"></div>
+            <div id="regCount" class="reg-count"></div>
+        </div
+        const submitBtn = document.getElementById('submitBtn');
+        const successAlert = document.getElementById('successAlert');
+        const registrationsList = document.getElementById('registrationsList');
+        const regItems = document.getElementById('regItems');
+        const regCount = document.getElementById('regCount');
+        let registrations = JSON.parse(localStorage.getItem('eventRegs')) || [];
+
+        // Render registrations
+        function renderRegistrations() {
+            regItems.innerHTML = ''
+            registrations.slice(-5).reverse().forEach((reg, index) => {
+                const item = document.createElement('div');
+                item.className = 'reg-item';
+                item.innerHTML = `
+                    <span>${reg.name} - ${reg.email}</sp         <small>${reg.phone}</small>
+                `;
+                regItems.appendChild(item);
+            });
+            regCount.textContent = `Total Registrations: ${registrations.length}`;
+           

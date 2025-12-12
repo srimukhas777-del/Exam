@@ -1,0 +1,192 @@
+<!DOCTYPE html>       <tton type="submit" id="submitBtn" disabled>Register for Event</b       <tton type="submit" id="submitBtn" disabled>Register for Event</button>
+
+            <div class="success-alert" id="successAlert">
+                🎉 Registration successful! Check your email for confirmation.
+            </div>
+        </form>
+        <div id="registrationsList" class="registrations-list" style="display: none;">
+            <h3 style="text-align: center; color: #333; margin-bottom: 15px;">Recent Registrations</h3>
+            <div id="regItems"></div>
+            <div id="regCount" class="reg-count"></div>
+        </div
+        const submitBtn = document.getElementById('submitBtn');
+        const successAlert = document.getElementById('successAlert');
+        const registrationsList = document.getElementById('registrationsList');
+        const regItems = document.getElementById('regItems');
+        const regCount = document.getElementById('regCount');
+        let registrations = JSON.parse(localStorage.getItem('eventRegs')) || [];
+
+        // Render registrations
+        function renderRegistrations() {
+            regItems.innerHTML = ''
+            registrations.slice(-5).reverse().forEach((reg, index) => {
+                const item = document.createElement('div');
+                item.className = 'reg-item';
+                item.innerHTML = `
+                    <span>${reg.name} - ${reg.email}</sp         <small>${reg.phone}</small>
+                `;
+                regItems.appendChild(item);
+            });
+            regCount.textContent = `Total Registrations: ${registrations.length}`;
+           
+-- INSERT --                                                                           utton>
+
+            <div class="success-alert" id="successAlert">
+                🎉 Registration successful! Check your email for confirmation.
+            </div>
+        </form>
+        <div id="registrationsList" class="registrations-list" style="display: none;">
+            <h3 style="text-align: center; color: #333; margin-bottom: 15px;">Recent Registrations</h3>
+            <div id="regItems"></div>
+            <div id="regCount" class="reg-count"></div>
+        </div
+        const submitBtn = document.getElementById('submitBtn');
+        const successAlert = document.getElementById('successAlert');
+        const registrationsList = document.getElementById('registrationsList');
+        const regItems = document.getElementById('regItems');
+        const regCount = document.getElementById('regCount');
+        let registrations = JSON.parse(localStorage.getItem('eventRegs')) || [];
+
+        // Render registrations
+        function renderRegistrations() {
+            regItems.innerHTML = ''
+            registrations.slice(-5).reverse().forEach((reg, index) => {
+                const item = document.createElement('div');
+                item.className = 'reg-item';
+                item.innerHTML = `
+                    <span>${reg.name} - ${reg.email}</sp         <small>${reg.phone}</small>
+                `;
+                regItems.appendChild(item);
+            });
+            regCount.textContent = `Total Registrations: ${registrations.length}`;
+           
+-- INSERT --                                                                           
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .registration-container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Ensures padding doesn't affect the total width */
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="registration-container">
+        <h2>🎉 Event Registration Form</h2>
+
+        <form action="/submit-registration" method="POST">
+            
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+              <tton type="submit" id="submitBtn" disabled>Register for Event</button>
+
+            <div class="success-alert" id="successAlert">
+                🎉 Registration successful! Check your email for confirmation.
+            </div>
+        </form>
+        <div id="registrationsList" class="registrations-list" style="display: none;">
+            <h3 style="text-align: center; color: #333; margin-bottom: 15px;">Recent Registrations</h3>
+            <div id="regItems"></div>
+            <div id="regCount" class="reg-count"></div>
+        </div
+        const submitBtn = document.getElementById('submitBtn');
+        const successAlert = document.getElementById('successAlert');
+        const registrationsList = document.getElementById('registrationsList');
+        const regItems = document.getElementById('regItems');
+        const regCount = document.getElementById('regCount');
+        let registrations = JSON.parse(localStorage.getItem('eventRegs')) || [];
+
+        // Render registrations
+        function renderRegistrations() {
+            regItems.innerHTML = ''
+            registrations.slice(-5).reverse().forEach((reg, index) => {
+                const item = document.createElement('div');
+                item.className = 'reg-item';
+                item.innerHTML = `
+                    <span>${reg.name} - ${reg.email}</sp         <small>${reg.phone}</small>
+                `;
+                regItems.appendChild(item);
+            });
+            regCount.textContent = `Total Registrations: ${registrations.length}`;
+           
+-- INSERT --                                                                                    <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{3}[0-9]{3}[0-9]{4}" placeholder="e.g., 1234567890" title="10 digits (no spaces or dashes)" required>
+            </div>
+            
+            <button type="submit">Register Now</button>
+            
+        </form>
+    </div>
+
+</body>
+</html>
